@@ -1,5 +1,5 @@
 {
- "updated": "01.12.2026",
+ "updated": "04.12.2026",
  "intro": "<p><b>Kto:</b> dwie rodziny, 4 dorosłych + 3 dzieci (8, 8 i 6 lat). <b>Kiedy:</b> wylot pt 19.02 (najlepiej po 14:00, rano też do rozważenia) albo sob 20.02, powrót najpóźniej nd 7.03.2027. Najwcześniej śr–czw 17–18.02 (oznaczone „wylot przed piątkiem”). <b>Skąd:</b> Kraków, ewentualnie Katowice, Warszawa.</p><p><b>Zasady:</b> wygoda dzieci przed ceną – długie loty dużymi samolotami, bez wąskich tanich linii (Air Arabia, flydubai). Najchętniej bez przesiadki w Zatoce Perskiej; Zatoka tylko wtedy, gdy wyraźnie wygodniej (Qatar, Emirates na dużych samolotach). Na miejscu wolimy prawdziwe życie (targi, pociągi, plantacje) niż hotel z basenem.</p><p class='m'>Stronę aktualizuje automatyczny zwiad: Sri Lanka we wtorki i piątki rano, inne kierunki raz w tygodniu. Ceny z Google Flights i KAYAK z dnia podanego przy opcji.</p>",
  "comfort": "💺 <b>Jak czytać „komfort”:</b> <b>szeroki kadłub</b> (A350, 777, 787) = dwa przejścia, więcej miejsca, ekrany, posiłki, lepsze powietrze i ciszej – na nocnym locie z dziećmi robi różnicę. <b>Wąski</b> (A320/A321, 737) = jedno przejście, rząd 3-3, jak Ryanair. Ranking: najpierw wygoda i brak Zatoki, potem godziny i liczba przesiadek, na końcu cena. <b>Godziny:</b> wylot między ok. 0:30 a 5:00 to dla nas najgorsza opcja (bez snu przed lotem) – gorsza niż start o 7–8 rano; dobry lot nocny to wylot ok. 20:00–23:30.",
  "options": [
@@ -8,10 +8,10 @@
    "tag": "Najwygodniej",
    "status": "ok",
    "gulf": false,
-   "pp": "5 196 zł",
-   "price_date": "24.11",
+   "pp": "4 952 zł",
+   "price_date": "04.12",
    "route": "Kraków → Zurych → Kolombo (bez przesiadki)",
-   "why": "Jedyny bezpośredni lot dużym samolotem do Kolombo w naszym oknie. Krótki dolot do Zurychu, potem jedna noc w samolocie. Wada: powrót z Kolombo w sobotę 6.03 i cena skacze (10.11: 4 304 zł, 14.11: 4 845, 24.11: 5 196). <b>27.11 Google: 4 508 zł/os. z biletem do Krakowa w niedzielę 7.03</b> (pewnie sobota z Kolombo i noc w Zurychu – patrz niżej); sam sobotni powrót się tego dnia nie wczytał. 1.12 Google dla 7 os. pokazał tylko loty przez Zatokę (Edelweiss się nie wczytał) – cena bez zmian do sprawdzenia.",
+   "why": "Jedyny bezpośredni lot dużym samolotem do Kolombo w naszym oknie. Krótki dolot do Zurychu, potem jedna noc w samolocie. Wada: powrót z Kolombo w sobotę 6.03 i cena skacze (10.11: 4 304 zł, 14.11: 4 845, 24.11: 5 196, 4.12: 4 952). <b>27.11 Google: 4 508 zł/os. z biletem do Krakowa w niedzielę 7.03</b> (pewnie sobota z Kolombo i noc w Zurychu – patrz niżej); sam sobotni powrót się tego dnia nie wczytał. 4.12 Google: 4 952 zł/os. z powrotem w sobotę; wariant z niedzielnym powrotem tego dnia zniknął.",
    "comfort": "Zurych → Kolombo: <b>Airbus A350</b>, szeroki kadłub (dwa przejścia, rząd 3-3-3), ok. 10 h nocą. Kraków → Zurych: SWISS, mały samolot, ok. 1 h 50 min.",
    "chips": [
     [
@@ -98,7 +98,7 @@
    "pp": "4 105 zł",
    "price_date": "27.11",
    "route": "Kraków → Wiedeń → Malé (Malediwy) → Kolombo",
-   "why": "Jeden bilet, ok. 400 zł/os. taniej niż Edelweiss. Dłużej o ok. 8 h, bo jest postój na Malediwach, a do Kolombo dolatujemy po południu (sob 17:30). <b>27.11 Google znów pokazuje trasę przez Wiedeń i Malediwy, z biletem powrotnym na niedzielę 7.03: 4 105 zł/os.</b> (24.11: 4 150 przez Bangkok, powrót sobota). Godziny powrotu do sprawdzenia przed zakupem.",
+   "why": "Jeden bilet, ok. 400 zł/os. taniej niż Edelweiss. Dłużej o ok. 8 h, bo jest postój na Malediwach, a do Kolombo dolatujemy po południu (sob 17:30). <b>27.11 Google znów pokazuje trasę przez Wiedeń i Malediwy, z biletem powrotnym na niedzielę 7.03: 4 105 zł/os.</b> (24.11: 4 150 przez Bangkok, powrót sobota). Godziny powrotu do sprawdzenia przed zakupem. <b>4.12 Google tego biletu (pt → nd) dla 7 os. już nie pokazał</b> – cena do ponownego sprawdzenia.",
    "comfort": "Wiedeń → Malé: Austrian, <b>duży samolot</b> (szeroki kadłub, typ do potwierdzenia), lot nocny. Malé → Kolombo: SriLankan, 1 h 25 min. Kraków → Wiedeń: mały samolot, 1 h.",
    "chips": [
     [
@@ -160,10 +160,10 @@
    "tag": "Nowe: bez Zatoki, duży samolot",
    "status": "ok",
    "gulf": false,
-   "pp": "3 351 zł + dolot do Paryża",
-   "price_date": "01.12, KAYAK",
+   "pp": "3 325 zł + dolot do Paryża",
+   "price_date": "04.12, KAYAK",
    "route": "Kraków → Paryż (easyJet, osobny bilet) → Kolombo, powrót bez przesiadki",
-   "why": "Duży samolot na obu długich lotach, bez Zatoki, powrót w niedzielę 7.03 bez przesiadki. <b>1.12 cena spadła do 3 351 zł/os.</b> (Air Caraïbes, dla 7 os.; 27.11: 3 955). Od drzwi do drzwi ok. <b>3 750–3 950 zł/os.</b> (lot 3 351 + easyJet Kraków → Paryż ok. 190 (sob 9:25 → CDG 11:50, Google 1.12) + powrót do Krakowa ok. 210 + nocleg w Paryżu). Wady: osobne bilety (zapas czasu w Paryżu), przejazd z lotniska CDG na Orly, a <b>w Krakowie jesteśmy dopiero w poniedziałek 8.03 rano</b> (w Paryżu lądujemy w niedzielę 21:30). Taryfa Soleil Basic – bagaż rejestrowany pewnie płatny osobno. Google Flights tej linii nie pokazuje.",
+   "why": "Duży samolot na obu długich lotach, bez Zatoki, powrót w niedzielę 7.03 bez przesiadki. <b>4.12: 3 325 zł/os.</b> (Air Caraïbes, dla 7 os.; 1.12: 3 351, 27.11: 3 955). Od drzwi do drzwi ok. <b>3 750–3 950 zł/os.</b> (lot 3 325 + easyJet Kraków → Paryż ok. 190 (sob 9:25 → CDG 11:50, Google 1.12) + powrót do Krakowa ok. 210 + nocleg w Paryżu). Wady: osobne bilety (zapas czasu w Paryżu), przejazd z lotniska CDG na Orly, a <b>w Krakowie jesteśmy dopiero w poniedziałek 8.03 rano</b> (w Paryżu lądujemy w niedzielę 21:30). Taryfa Soleil Basic – bagaż rejestrowany pewnie płatny osobno. Google Flights tej linii nie pokazuje.",
    "comfort": "Paryż → Kolombo i z powrotem: <b>Airbus A350</b> (szeroki kadłub). W drodze tam postój w Malé (Malediwy) ok. 1 h 30 min, z powrotem bez przesiadki, 11 h. Kraków → Paryż: easyJet, wąski, 2 h 25 min.",
    "chips": [
     [
@@ -1903,10 +1903,10 @@
    "tag": "Fajne znalezisko",
    "status": "ok",
    "gulf": false,
-   "pp": "3 471 zł",
-   "price_date": "27.11, KAYAK",
+   "pp": "3 373 zł",
+   "price_date": "04.12, KAYAK",
    "route": "Kraków → Amsterdam → Bridgetown (Barbados)",
-   "why": "Jeden bilet KLM z Krakowa, jedna przesiadka w Amsterdamie, bez Zatoki – <b>3 471 zł</b> (20.11: 3 352), najtaniej ze wszystkich wygodnych lotów. KLM lata tam 3 razy w tygodniu, więc miejsca mogą szybko zniknąć.",
+   "why": "Jeden bilet KLM z Krakowa, jedna przesiadka w Amsterdamie, bez Zatoki – <b>3 373 zł</b> (27.11: 3 471, 20.11: 3 352), najtaniej ze wszystkich wygodnych lotów. KLM lata tam 3 razy w tygodniu, więc miejsca mogą szybko zniknąć.",
    "comfort": "Amsterdam ⇄ Barbados: KLM <b>Boeing 787-9</b> (szeroki; tak było w sezonie 2025/26 – do potwierdzenia na 2027). Kraków ⇄ Amsterdam: mały samolot.",
    "chips": [
     [
@@ -2207,8 +2207,8 @@
      "Nad Rosją"
     ],
     [
-     "bad",
-     "Wjazd zależy od decyzji Chin na 2027"
+     "ok",
+     "Bez wizy (do 31.12.2028)"
     ]
    ],
    "out_title": "Tam: pt 19.02 → sob 20.02",
@@ -2269,7 +2269,7 @@
      "nd 7.03 · Warszawa"
     ]
    ],
-   "note": "Wjazd przez Pekin to nie program Hainanu: potrzebny ogólny ruch bezwizowy na 2027 (jeszcze nie ogłoszony, zwykle Chiny przedłużają w listopadzie–grudniu) albo wiza.",
+   "note": "Wjazd przez Pekin bez wizy: 1.12.2026 Chiny przedłużyły ruch bezwizowy dla Polaków (do 30 dni) do 31.12.2028 (Euronews 1.12.2026).",
    "kayak": "WAW-SYX/2027-02-19/2027-03-06",
    "book": [
     "",
@@ -3090,7 +3090,7 @@
     ],
     [
      "Wjazd",
-     "lot z Hongkongu do Sanyi = program bezwizowy Hainanu (30 dni, Polska na liście, tylko wyspa). Wjazd przez Pekin/Kanton wymaga ogólnego ruchu bezwizowego – dla Polaków ogłoszony tylko do 31.12.2026, na 2027 jeszcze nic (18.11). Hongkong bez wizy."
+     "lot z Hongkongu do Sanyi = program bezwizowy Hainanu (30 dni, Polska na liście, tylko wyspa). Od 1.12.2026 Chiny przedłużyły ogólny ruch bezwizowy (30 dni, Polska na liście) do 31.12.2028 – więc także wjazd przez Pekin/Kanton bez wizy. Hongkong bez wizy."
     ],
     [
      "Uwaga",
